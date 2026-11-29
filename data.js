@@ -7,15 +7,15 @@ const RECORD = {
   username: "WarriorA350",
   robloxId: "4028570900",
   discordId: "1198689576093495348",
-  rank: "[E9B] Command Sergeant Major ",
+  rank: "[O8] Major General",
   command: "Army Special Operation Command",
   division: "John F. Kennedy Special Warfare Center and School",
   brigade: "-",
   company: "-",
   joinDate: "10/03/2026",
   timeOfService: "",
-  position: "Regimental Sergeant Major ",
-  positionDate: "15/09/2026",
+  position: "Commanding Officer",
+  positionDate: "29/11/2026",
   profileImage: "https://i.imgur.com/1VgpzOd.png",
 
   // Put only awards actually earned here. `group` controls the heading shown
