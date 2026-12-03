@@ -87,7 +87,7 @@ const RECORD = {
     category: "badges",
     group: "Group 4",
     name: "Military Freefall Badge",
-    suffix: "Jumpmaster - 3 Combat Jump Stars",
+    suffix: "Master - 3 Combat Jump Stars",
     image: "https://i.imgur.com/vm5u586.png"
   },
 {
