@@ -87,15 +87,15 @@ const RECORD = {
     category: "badges",
     group: "Group 4",
     name: "Military Freefall Badge",
-    suffix: "Master - 3 Combat Jump Stars ",
+    suffix: "Jumpmaster - 3 Combat Jump Stars",
     image: "https://i.imgur.com/vm5u586.png"
   },
 {
     category: "badges",
     group: "Group 4",
     name: "Special Operations Diver Badge",
-    suffix: "Basic",
-    image: "https://i.imgur.com/LjIu4wp.png"
+    suffix: "Supervisor",
+    image: "https://i.imgur.com/hiRezbF.png"
   },
 {
     category: "badges",
@@ -207,7 +207,7 @@ const RECORD = {
     group: "Foreign Awards",
     name: "British Skill at Arms Badge",
     suffix: "",
-    image: "https://i.ebayimg.com/images/g/n9oAAOxydgZTIIKG/s-l400.jpg"
+    image: "https://i.imgur.com/upB3c8q.png"
   },
 {
     category: "badges",
